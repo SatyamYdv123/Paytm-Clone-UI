@@ -1,0 +1,993 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paytm Clone</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="w-screen h-screen overflow-x-hidden relative scroll-smooth">
+
+
+        <!-- Navbar -->
+        <nav class="w-full h-24 flex justify-center items-center shadow-lg sticky top-0 bg-white z-30">
+            <div class="w-[90%] max-w-[1300px] flex justify-between items-center">
+
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <button class="hidden large:block text-xl">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <img src="assets/asset 0.svg" alt="" class="cursor-pointer verySmall:w-28 small:w-32" />
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="flex large:hidden">
+                    <p class="text-lg font-semibold hover:bg-slate-100 px-4 py-2 rounded-md cursor-pointer">
+                        Paytm for Consumer
+                    </p>
+                    <p class="text-lg font-semibold hover:bg-slate-100 px-4 py-2 rounded-md cursor-pointer">
+                        Paytm for Business
+                    </p>
+                    <p class="text-lg font-semibold hover:bg-slate-100 px-4 py-2 rounded-md cursor-pointer">
+                        Investor Relations
+                    </p>
+                    <p class="text-lg font-semibold hover:bg-slate-100 px-4 py-2 rounded-md cursor-pointer">
+                        Company
+                    </p>
+                    <p class="text-lg font-semibold hover:bg-slate-100 px-4 py-2 rounded-md cursor-pointer">
+                        Career
+                    </p>
+                </div>
+
+                <!-- Sign In -->
+                <button
+                    class="group flex items-center bg-nilla rounded-3xl hover:bg-darkNilla px-1 py-1 verySmall:px-2 small:px-2">
+                    <p class="text-white mr-2 font-medium verySmall:hidden small:text-sm">
+                        Sign In
+                    </p>
+                    <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle class="group-hover:fill-nilla" cx="17" cy="17" r="17" fill="#002970" />
+                        <circle cx="17" cy="14.7331" r="7.93333" fill="white" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M4.07898 28.048C6.58399 23.4894 11.4312 20.3999 16.9999 20.3999C22.5687 20.3999 27.4159 23.4894 29.9209 28.048C26.8029 31.691 22.1711 33.9999 16.9999 33.9999C11.8288 33.9999 7.19693 31.691 4.07898 28.048Z"
+                            fill="white" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+
+        <!-- Smiley Section -->
+        <section class="w-full bg-lightColor flex justify-center items-center px-4 py-3">
+            <p
+                class="text-center font-normal text-base medium:text-sm small:text-xs verySmall:text-[11px] leading-6 small:leading-5">
+                <span class="font-semibold">
+                    No Wallet KYC Required
+                </span>
+                <span class="text-2xl medium:text-xl small:text-lg verySmall:text-base">
+                    😊
+                </span>
+                <span>
+                    to pay using UPI on Paytm.
+                </span>
+                <span class="font-semibold cursor-pointer hover:underline">
+                    Learn more.
+                </span>
+            </p>
+        </section>
+
+
+        <!-- Payment App -->
+        <section id="main" class="w-full flex justify-center py-16">
+            <div
+                class="w-[90%] max-w-[1300px] flex justify-between items-center gap-10 medium:flex-col-reverse medium:text-center">
+
+                <!-- Left -->
+                <div class="flex flex-col items-start gap-10 medium:items-center">
+                    <img src="assets/asset 2.avif" alt="" class="w-24 small:w-20 verySmall:w-16">
+                    <div class="flex flex-col gap-6">
+                        <h1
+                            class="font-bold text-6xl w-[600px] large:text-5xl medium:text-4xl small:text-3xl verySmall:text-2xl large:w-full">
+                            India's Most-loved Payments App
+                        </h1>
+                        <p class="text-lg font-medium w-[450px] large:w-full medium:text-base small:text-sm">
+                            Recharge & pay bills, book flights &
+                            movie tickets, open a savings account,
+                            invest in stocks & mutual funds,
+                            and do a lot more.
+                        </p>
+                    </div>
+                    <button
+                        class="flex items-center gap-2  bg-black text-white  px-8 py-3 rounded-full  border border-black  hover:bg-white hover:text-black  transition-all  medium:px-6  small:px-5  small:text-sm">
+                        <span class="font-semibold">
+                            Download Paytm App
+                        </span>
+                        <i class="fa-brands fa-apple"></i>
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+                </div>
+
+                <!-- Right -->
+                <div class="flex justify-center">
+                    <img src="assets/asset 3.avif" alt=""
+                        class="w-full max-w-[530px] large:max-w-[450px] medium:max-w-[380px] small:max-w-[300px] verySmall:max-w-[240px]">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Recharge & Pay Bills on Paytm -->
+        <section class="w-full bg-nilla flex justify-center py-16">
+            <div class="w-[90%] max-w-[1300px]">
+                <h2 class="text-white font-bold text-4xl medium:text-3xl small:text-2xl verySmall:text-xl">
+                    Recharge & Pay Bills on Paytm
+                </h2>
+                <div class="flex flex-wrap justify-center gap-6 mt-12">
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightNilla transition-all cursor-pointer">
+                        <img src="assets/asset 4.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Recharge <br> Prepaid <br> Mobile
+                            <i class="fa-solid fa-angle-right"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightNilla transition-all cursor-pointer">
+                        <img src="assets/asset 5.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Pay <br> Electricity <br> Bill
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightNilla transition-all cursor-pointer">
+                        <img src="assets/asset 6.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Recharge <br> DTH <br> Connection
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightNilla transition-all cursor-pointer">
+                        <img src="assets/asset 7.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Book <br> Gas <br> Cylinder
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightNilla transition-all cursor-pointer">
+                        <img src="assets/asset 8.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Pay <br> Broadband & <br> Landline Bill
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightNilla transition-all cursor-pointer">
+                        <img src="assets/asset 9.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Pay <br> Education <br> Fee
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightNilla transition-all cursor-pointer">
+                        <img src="assets/asset 10.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> All <br> Payment <br> Services
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Book & Buy on Paytm -->
+        <section class="w-full bg-darkNilla flex justify-center py-16">
+            <div class="w-[90%] max-w-[1300px]">
+                <h2 class="text-white font-bold text-4xl medium:text-3xl small:text-2xl verySmall:text-xl">
+                    Book & Buy on Paytm
+                </h2>
+                <div class="flex flex-wrap justify-center gap-6 mt-12">
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightDarkNilla transition-all cursor-pointer">
+                        <img src="assets/asset 11.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Movie <br> Tickets
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightDarkNilla transition-all cursor-pointer">
+                        <img src="assets/asset 12.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Flight <br> Tickets
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightDarkNilla transition-all cursor-pointer">
+                        <img src="assets/asset 13.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Bus <br> Tickets
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightDarkNilla transition-all cursor-pointer">
+                        <img src="assets/asset 14.avif" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Train <br> Tickets
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightDarkNilla transition-all cursor-pointer">
+                        <img src="assets/asset 15.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Buy <br> Insurance
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightDarkNilla transition-all cursor-pointer">
+                        <img src="assets/asset 16.png" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> International <br> Flights
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="w-40 p-4 rounded-2xl hover:bg-lightDarkNilla transition-all cursor-pointer">
+                        <img src="assets/asset 17.webp" class="w-16" alt="">
+                        <p class="text-white text-lg font-medium mt-4"> Invest <br> in Stocks
+                            <i class="fa-solid fa-angle-right ml-1"></i>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Paytm Payment Instruments -->
+        <section class="w-full bg-bgColor flex justify-center py-20 px-4">
+            <div class="w-[90%] max-w-[1300px]">
+                <div class="flex flex-col gap-10">
+                    <h1 class="text-5xl font-bold large:text-4xl medium:text-3xl small:text-2xl">
+                        Paytm Payment Instruments
+                    </h1>
+
+                    <!-- Wallet -->
+                    <div
+                        class="bg-white rounded-2xl flex justify-between items-center px-16 py-16 medium:flex-col-reverse medium:gap-10 medium:px-8">
+
+                        <!-- Left -->
+                        <div class="flex flex-col gap-8 items-start medium:items-center medium:text-center">
+
+                            <div class="flex items-center gap-5">
+                                <img class="w-20 small:w-16" src="assets/asset 18.png" alt="">
+                                <p class="w-11 text-base font-bold">
+                                    Paytm Wallet
+                                </p>
+                            </div>
+                            <h2
+                                class="text-4xl font-bold w-96 large:text-3xl medium:text-2xl small:text-xl medium:w-full">
+                                The Fastest Way to Pay In-store & Online.
+                            </h2>
+                            <p class="font-medium text-lg w-[420px] medium:w-full small:text-base"> Load up your Paytm
+                                Wallet for free and make payments in a jiffy at over 21 million stores, websites and
+                                apps.
+                            </p>
+                            <button
+                                class="relative  group flex justify-center items-center gap-3 bg-darkNilla text-white px-6 py-3 rounded-3xl hover:bg-nilla ">
+                                <p class="text-base font-medium">Learn More </p>
+                                <i class="fa-solid fa-angle-right group-hover:translate-x-1 transition-all duration-150 "
+                                    style="color: #ffffff; "></i>
+                                <div
+                                    class="after:content-[''] bg-white w-2 h-[2px] scale-x-0 absolute translate-x-12 group-hover:scale-x-[1] transition-all duration-150">
+                                </div>
+                            </button>
+                        </div>
+
+                        <!-- Right -->
+                        <img src="assets/asset 19.webp" alt=""
+                            class="w-full max-w-[510px] large:max-w-[430px] medium:max-w-[350px] small:max-w-[280px]">
+                    </div>
+
+                    <!-- UPI -->
+                    <div
+                        class="bg-white rounded-2xl flex justify-between items-center px-16 py-16 medium:flex-col-reverse medium:gap-10 medium:px-8">
+
+                        <!-- Left -->
+                        <div class="flex flex-col gap-8 items-start medium:items-center medium:text-center">
+                            <div class="flex items-center gap-5">
+                                <img class="w-20 small:w-16" src="assets/asset 20.png" alt="">
+                                <p class="w-11 text-base font-bold">
+                                    Paytm UPI
+                                </p>
+                            </div>
+                            <h2
+                                class="text-4xl font-bold w-96 large:text-3xl medium:text-2xl small:text-xl medium:w-full">
+                                Pay anyone directly from your bank account
+                            </h2>
+                            <p class="font-medium text-lgw-[420px]medium:w-fullsmall:text-base">
+                                Pay anyone, everywhere. Make contactless &
+                                secure payments in stores or online using
+                                Paytm UPI or directly from your Bank
+                                Account. Plus, send & receive money from
+                                anyone.
+                            </p>
+                            <button
+                                class="relative  group flex justify-center items-center gap-3 bg-darkNilla text-white px-6 py-3 rounded-3xl hover:bg-nilla ">
+                                <p class="text-base font-medium">Learn More </p>
+                                <i class="fa-solid fa-angle-right group-hover:translate-x-1 transition-all duration-150 "
+                                    style="color: #ffffff; "></i>
+                                <div
+                                    class="after:content-[''] bg-white w-2 h-[2px] scale-x-0 absolute translate-x-12 group-hover:scale-x-[1] transition-all duration-150">
+                                </div>
+                            </button>
+                        </div>
+
+                        <!-- Right -->
+                        <img src="assets/asset 21.webp" alt=""
+                            class="w-full max-w-[510px] large:max-w-[430px] medium:max-w-[350px] small:max-w-[280px]">
+                    </div>
+
+                    <!-- Payment Postpaid -->
+                    <div
+                        class="bg-white rounded-2xl flex justify-between items-center px-16 py-16 medium:flex-col-reverse medium:gap-10 medium:px-8">
+
+                        <!-- Left -->
+                        <div class="flex flex-col gap-8 items-start medium:items-center medium:text-center">
+                            <div class="flex items-center gap-5">
+                                <img src="assets/asset 22.webp" class="w-20 small:w-16" alt="">
+                                <p class="w-11 text-base font-bold">
+                                    Paytm Postpaid
+                                </p>
+                            </div>
+                            <h2
+                                class="text-4xl font-bold w-[25rem] large:text-3xl medium:text-2xl small:text-xl medium:w-full">
+                                Want it?<br> No more waiting for it.
+                            </h2>
+                            <p class="font-medium text-lg w-[420px] medium:w-full small:text-base"> With Payment
+                                Postpaid, your wishlist doesn't have to be on the waitlist. Shop for the things you want
+                                today and pay for them next month.
+                            </p>
+                            <button
+                                class="relative  group flex justify-center items-center gap-3 bg-darkNilla text-white px-6 py-3 rounded-3xl hover:bg-nilla ">
+                                <p class="text-base font-medium">Learn More </p>
+                                <i class="fa-solid fa-angle-right group-hover:translate-x-1 transition-all duration-150 "
+                                    style="color: #ffffff; "></i>
+                                <div
+                                    class="after:content-[''] bg-white w-2 h-[2px] scale-x-0 absolute translate-x-12 group-hover:scale-x-[1] transition-all duration-150">
+                                </div>
+                            </button>
+                        </div>
+
+                        <!-- Right -->
+                        <img src="assets/asset 23.webp" alt=""
+                            class="w-full max-w-[510px] large:max-w-[430px] medium:max-w-[350px] small:max-w-[280px]">
+                    </div>
+
+                    <!-- Credit Cards -->
+                    <div class="flex justify-between gap-8 medium:flex-col">
+
+                        <!-- Card 1 -->
+                        <div class="w-[48%] medium:w-full bg-white rounded-2xl p-10 flex flex-col gap-8 justify-end">
+                            <img src="assets/asset 24.png" class="w-52 medium:w-44" alt="">
+                            <h2
+                                class="text-4xl font-bold w-96 medium:w-full large:text-3xl medium:text-2xl small:text-xl">
+                                Unlimited Cashback Every time
+                            </h2>
+                            <p class="text-xl font-medium w-[420px] medium:w-full small:text-base">
+                                Paytm HDFC Bank Select Credit Card.
+                                A card with assured Cashback and
+                                incredible offers.
+                            </p>
+                            <img src="assets/asset 25.webp"
+                                class="w-full max-w-[470px] large:max-w-[380px] small:max-w-[300px]" alt="">
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="w-[48%] medium:w-full bg-white rounded-2xl p-10 flex flex-col gap-8 justify-end">
+                            <img src="assets/asset 26.png" class="w-52 medium:w-44" alt="">
+                            <h2
+                                class="text-4xl font-bold w-96 medium:w-full large:text-3xl medium:text-2xl small:text-xl">
+                                India's Most Sincere Credit Card
+                            </h2>
+                            <p class="text-xl font-medium w-[420px] medium:w-full small:text-base"> Paytm SBI Card
+                                SELECT with Intelligent Features & Great Rewards that Never Expire.
+                            </p>
+                            <img src="assets/asset 27.webp"
+                                class="w-full max-w-[470px] large:max-w-[380px] small:max-w-[300px]" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Financial Services by Paytm -->
+        <section class="w-full flex justify-center bg-white py-20 px-4">
+            <div class="w-[90%] max-w-[1300px] flex flex-col gap-12">
+
+                <!-- Heading -->
+                <h1 class="font-bold text-5xl large:text-4xl medium:text-3xl small:text-2xl">Financial Services by Paytm
+                </h1>
+
+                <!-- Content -->
+                <div
+                    class="bg-white rounded-2xl flex justify-between items-center gap-10 py-10 medium:flex-col-reverse medium:text-center">
+
+                    <!-- Left -->
+                    <div class="flex flex-col gap-8 items-start medium:items-center">
+                        <img src="assets/asset 28.png" class="w-56 medium:w-48 small:w-40" alt="">
+                        <h2
+                            class="font-bold text-4xl w-[420px] large:text-3xl medium:text-2xl small:text-xl medium:w-full">
+                            India's most sincere bank.
+                        </h2>
+                        <p class="text-xl font-medium w-[520px] medium:w-full medium:text-lg small:text-base"> Paytm
+                            Payments Bank offers secure, transparent and risk-free banking at your fingertips. With
+                            instant account opening, virtual debit card and zero balance requirements, experience the
+                            future of banking today.
+                        </p>
+                        <button
+                            class="relative  group flex justify-center items-center gap-3 bg-darkNilla text-white px-6 py-3 rounded-3xl hover:bg-nilla ">
+                            <p class="text-base font-medium">Learn More </p>
+                            <i class="fa-solid fa-angle-right group-hover:translate-x-1 transition-all duration-150 "
+                                style="color: #ffffff; "></i>
+                            <div
+                                class="after:content-[''] bg-white w-2 h-[2px] scale-x-0 absolute translate-x-12 group-hover:scale-x-[1] transition-all duration-150">
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Right -->
+                    <div class="flex justify-center">
+                        <img src="assets/asset 29.webp" alt=""
+                            class="w-full max-w-[520px] large:max-w-[430px] medium:max-w-[360px] small:max-w-[280px] verySmall:max-w-[230px]">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Build Long-term Wealth & Achieve your Goals -->
+        <section class="relative bgI w-full flex justify-center py-20 px-4">
+            <div class="w-[90%] max-w-[1300px]">
+                <div class="flex justify-between items-center gap-12 medium:flex-col medium:text-center">
+
+                    <!-- Left Image -->
+                    <div class="flex justify-center">
+                        <img src="assets/asset 31.webp" alt=""
+                            class="w-full max-w-[500px] large:max-w-[430px] medium:max-w-[350px] small:max-w-[280px] verySmall:max-w-[230px]">
+                    </div>
+
+                    <!-- Right Content -->
+                    <div class="flex flex-col gap-8 items-start medium:items-center">
+                        <img src="assets/asset 30.webp" alt="" class="w-56 medium:w-48 small:w-40">
+                        <h2
+                            class="font-bold text-4xl w-[420px] large:text-3xl medium:text-2xl small:text-xl medium:w-full">
+                            Build Long-term Wealth &
+                            Achieve your Goals.
+                        </h2>
+                        <p class="text-xl font-medium w-[500px] medium:w-full medium:text-lg small:text-base"> Investing
+                            on Paytm Money is transparent, low-cost and commission-free. Buy stocks & mutual funds that
+                            can help you create wealth and realise your dreams.
+                        </p>
+                        <button
+                            class="relative  group flex justify-center items-center gap-3 bg-darkNilla text-white px-6 py-3 rounded-3xl hover:bg-nilla ">
+                            <p class="text-base font-medium">Learn More </p>
+                            <i class="fa-solid fa-angle-right group-hover:translate-x-1 transition-all duration-150 "
+                                style="color: #ffffff; "></i>
+                            <div
+                                class="after:content-[''] bg-white w-2 h-[2px] scale-x-0 absolute translate-x-12 group-hover:scale-x-[1] transition-all duration-150">
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Insurance made easy -->
+        <section class="w-full bg-white flex justify-center py-20 px-4">
+            <div class="w-[90%] max-w-[1300px]">
+                <div class="flex justify-between items-center gap-12 medium:flex-col-reverse medium:text-center">
+
+                    <!-- Left Content -->
+                    <div class="flex flex-col gap-8 items-start medium:items-center">
+                        <img src="assets/asset 33.webp" alt="" class="w-56 medium:w-48 small:w-40">
+                        <h2
+                            class="font-bold text-4xl w-[420px] large:text-3xl medium:text-2xl small:text-xl medium:w-full">
+                            Insurance made easy
+                        </h2>
+                        <p class="text-xl font-medium w-[500px] medium:w-full medium:text-lg small:text-base"> Buying
+                            insurance does not have to be tedious, time-consuming & confusing. Paytm Insurance removes
+                            the worry of getting insured by making it simple, convenient & easy to understand.
+                        </p>
+                        <button
+                            class="relative  group flex justify-center items-center gap-3 bg-darkNilla text-white px-6 py-3 rounded-3xl hover:bg-nilla ">
+                            <p class="text-base font-medium">Learn More </p>
+                            <i class="fa-solid fa-angle-right group-hover:translate-x-1 transition-all duration-150 "
+                                style="color: #ffffff; "></i>
+                            <div
+                                class="after:content-[''] bg-white w-2 h-[2px] scale-x-0 absolute translate-x-12 group-hover:scale-x-[1] transition-all duration-150">
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Right Image -->
+                    <div class="flex justify-center">
+                        <img src="assets/asset 34.webp" alt=""
+                            class="w-full max-w-[500px] large:max-w-[430px] medium:max-w-[350px] small:max-w-[280px] verySmall:max-w-[230px]">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Get a Personal Loan in 2 Minutes -->
+        <section class="w-full bg-[#f5f7fa] flex justify-center py-20 px-4">
+            <div class="w-[90%] max-w-[1300px]">
+                <div class="flex justify-between items-center gap-12 medium:flex-col medium:text-center">
+
+                    <!-- Left Image -->
+                    <div class="flex justify-center">
+                        <img src="assets/asset 36.webp" alt=""
+                            class="w-full max-w-[500px] large:max-w-[430px] medium:max-w-[350px] small:max-w-[280px] verySmall:max-w-[230px]">
+                    </div>
+
+                    <!-- Right Content -->
+                    <div class="flex flex-col gap-8 items-start medium:items-center">
+                        <img src="assets/asset 35.png" alt="" class="w-56 medium:w-48 small:w-40">
+                        <h2
+                            class="font-bold text-4xl w-[420px] large:text-3xl medium:text-2xl small:text-xl medium:w-full">
+                            Get a Personal Loan in 2 Minutes.
+                        </h2>
+                        <p class="text-xl font-medium w-[500px] medium:w-full medium:text-lg small:text-base"> Paytm
+                            offers India's quickest multi-purpose, hassle-free loan. It is 100% digital, transparent,
+                            secure and paperless.
+                        </p>
+                        <button
+                            class="relative  group flex justify-center items-center gap-3 bg-darkNilla text-white px-6 py-3 rounded-3xl hover:bg-nilla ">
+                            <p class="text-base font-medium">Learn More </p>
+                            <i class="fa-solid fa-angle-right group-hover:translate-x-1 transition-all duration-150 "
+                                style="color: #ffffff; "></i>
+                            <div
+                                class="after:content-[''] bg-white w-2 h-[2px] scale-x-0 absolute translate-x-12 group-hover:scale-x-[1] transition-all duration-150">
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Business Services by Paytm -->
+        <section class="w-full flex justify-center py-20 px-4">
+            <div class="w-[90%] max-w-[1300px] flex flex-col gap-12">
+
+                <!-- Heading -->
+                <h1 class="font-bold text-5xl large:text-4xl medium:text-3xl small:text-2xl">
+                    Business Services by Paytm
+                </h1>
+
+                <!-- Card 1 -->
+                <div
+                    class="bg-[#f5f7fa] rounded-2xl flex justify-between items-center gap-10 p-10 medium:flex-col-reverse medium:text-center">
+
+                    <!-- Left -->
+                    <div class="flex flex-col gap-8 items-start medium:items-center">
+                        <h2
+                            class="font-bold text-4xl w-[420px] large:text-3xl medium:text-2xl small:text-xl medium:w-full">
+                            Accept payments online with ease
+                        </h2>
+                        <p class="text-xl font-medium w-[450px] medium:w-full medium:text-lg small:text-base"> Grow your
+                            business with the payment gateway that powers India's largest brands and even the Paytm App.
+                        </p>
+                        <button
+                            class="relative  group flex justify-center items-center gap-3 bg-darkNilla text-white px-6 py-3 rounded-3xl hover:bg-nilla ">
+                            <p class="text-base font-medium">Learn More </p>
+                            <i class="fa-solid fa-angle-right group-hover:translate-x-1 transition-all duration-150 "
+                                style="color: #ffffff; "></i>
+                            <div
+                                class="after:content-[''] bg-white w-2 h-[2px] scale-x-0 absolute translate-x-12 group-hover:scale-x-[1] transition-all duration-150">
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Right -->
+                    <img src="assets/asset 37.avif" alt=""
+                        class="w-full max-w-[430px] large:max-w-[350px] medium:max-w-[300px] small:max-w-[250px]">
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="bg-[#f5f7fa] rounded-2xl flex justify-between items-center gap-10 p-10 medium:flex-col-reverse medium:text-center">
+
+                    <!-- Left -->
+                    <div class="flex flex-col gap-8 items-start medium:items-center">
+                        <h2
+                            class="font-bold text-4xl w-[420px] large:text-3xl medium:text-2xl small:text-xl medium:w-full">
+                            In-shop payments powered by Paytm
+                        </h2>
+                        <p class="text-xl font-medium w-[450px] medium:w-full medium:text-lg small:text-base"> Millions
+                            of small & big businesses use Paytm to accept payments anywhere, anytime with a wide range
+                            of merchant solutions.
+                        </p>
+                        <button
+                            class="relative  group flex justify-center items-center gap-3 bg-darkNilla text-white px-6 py-3 rounded-3xl hover:bg-nilla ">
+                            <p class="text-base font-medium">Learn More </p>
+                            <i class="fa-solid fa-angle-right group-hover:translate-x-1 transition-all duration-150 "
+                                style="color: #ffffff; "></i>
+                            <div
+                                class="after:content-[''] bg-white w-2 h-[2px] scale-x-0 absolute translate-x-12 group-hover:scale-x-[1] transition-all duration-150">
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Right -->
+                    <img src="assets/asset 38.webp" alt=""
+                        class="w-full max-w-[430px] large:max-w-[350px] medium:max-w-[300px] small:max-w-[250px]">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Business Tools to help your business grow -->
+        <section class="w-full flex justify-center py-20 px-4">
+            <div class="w-[90%] max-w-[1300px]">
+
+                <!-- Heading -->
+                <h1 class="font-bold text-5xl large:text-4xl medium:text-3xl small:text-2xl w-full medium:text-center">
+                    Business Tools to help your business grow
+                </h1>
+
+                <!-- Cards -->
+                <div class="grid grid-cols-4 large:grid-cols-2 small:grid-cols-2 verySmall:grid-cols-1 gap-10 mt-16">
+
+                    <!-- Card 1 -->
+                    <div class="flex flex-col gap-6">
+                        <img src="assets/asset 39.webp" alt="" class="w-60 medium:w-52 small:w-44">
+                        <h2 class="text-2xl font-bold"> POS Billing <br> Software
+                        </h2>
+                        <p class="text-xl font-medium medium:text-lg small:text-base"> Say Hello to Smart Retail
+                            Business Management
+                        </p>
+                        <button class="group flex items-center gap-2 font-bold">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-all"></i>
+                        </button>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="flex flex-col gap-6">
+                        <img src="assets/asset 41.webp" alt="" class="w-60 medium:w-52 small:w-44">
+                        <h2 class="text-2xl font-bold"> Payment for <br> Business App
+                        </h2>
+                        <p class="text-xl font-medium medium:text-lg small:text-base"> Everything you need to manage
+                            your business on your phone
+                        </p>
+                        <button class="group flex items-center gap-2 font-bold">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-all"></i>
+                        </button>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="flex flex-col gap-6">
+                        <img src="assets/asset 42.webp" alt="" class="w-60 medium:w-52 small:w-44">
+                        <h2 class="text-2xl font-bold"> Advertise on <br> Paytm
+                        </h2>
+                        <p class="text-xl font-medium medium:text-lg small:text-base"> Grow your business by advertising
+                            on India's largest mobile business
+                        </p>
+                        <button class="group flex items-center gap-2 font-bold">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-all"></i>
+                        </button>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="flex flex-col gap-6">
+                        <img src="assets/asset 43.webp" alt="" class="w-60 medium:w-52 small:w-44">
+                        <h2 class="text-2xl font-bold"> Business <br> Khata
+                        </h2>
+                        <p class="text-xl font-medium medium:text-lg small:text-base"> Managing Khata made easy
+                        </p>
+                        <button class="group flex items-center gap-2 font-bold">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-all"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Bull Section -->
+        <section class="w-full flex justify-center py-20 px-4 bg-white">
+            <div class="w-[90%] max-w-[1300px] flex flex-col gap-20">
+
+                <!-- Wealth Section -->
+                <div class="flex justify-between gap-12 medium:flex-col">
+
+                    <!-- Left -->
+                    <div class="flex flex-col gap-6 medium:items-center medium:text-center">
+                        <img src="assets/asset 44.webp" class="w-36 small:w-28" alt="">
+                        <p class="text-lg font-medium"> Get started on wealth creation <br> journey with Zero brokerage
+                            fee <br> & no hidden charges.
+                        </p>
+                        <button class="font-semibold text-lightNilla
+                           hover:text-black transition-all">
+                            Learn More
+                        </button>
+                    </div>
+
+                    <!-- Right Cards -->
+                    <div class="grid grid-cols-4 large:grid-cols-2 verySmall:grid-cols-1 gap-5 flex-1">
+
+                        <!-- Card 1 -->
+                        <div class="group bg-ultalightNilla rounded-xl p-3 hover:bg-lightNilla transition-all">
+                            <div class="overflow-hidden rounded-xl">
+                                <img src="assets/asset 45.webp" class="w-full group-hover:scale-110 transition-all"
+                                    alt="">
+                            </div>
+                            <p class="text-center text-white font-bold text-lg pt-4">
+                                Invest in <br> Stocks
+                            </p>
+                        </div>
+
+                        <!-- Card 2 -->
+
+                        <div class="group bg-ultalightNilla rounded-xl p-3 hover:bg-lightNilla transition-all">
+                            <div class="overflow-hidden rounded-xl">
+                                <img src="assets/asset 46.webp" class="w-full group-hover:scale-110 transition-all"
+                                    alt="">
+                            </div>
+                            <p class="text-center text-white font-bold text-lg pt-4">
+                                Apply for IPO
+                            </p>
+                        </div>
+
+                        <!-- Card 3 -->
+
+                        <div class="group bg-ultalightNilla rounded-xl p-3 hover:bg-lightNilla transition-all">
+                            <div class="overflow-hidden rounded-xl">
+                                <img src="assets/asset 47.webp" class="w-full group-hover:scale-110 transition-all"
+                                    alt="">
+                            </div>
+                            <p class="text-center text-white font-bold text-lg pt-4">
+                                Invest in <br> ETFs
+                            </p>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="group bg-ultalightNilla rounded-xl p-3 hover:bg-lightNilla transition-all">
+                            <div class="overflow-hidden rounded-xl">
+                                <img src="assets/asset 48.webp" class="w-full group-hover:scale-110 transition-all"
+                                    alt="">
+                            </div>
+                            <p class="text-center text-white font-bold text-lg pt-4">
+                                Buy Gold
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Travel Section -->
+                <div class="flex justify-between gap-12 medium:flex-col">
+
+                    <!-- Left -->
+                    <div class="flex flex-col gap-6 medium:items-center medium:text-center">
+                        <img src="assets/asset 50.webp" class="w-36 small:w-28" alt="">
+                        <p class="text-lg font-medium"> Best travel solutions with <br> quick ticket bookings, <br>
+                            great offers and easy refunds.
+                        </p>
+                        <button class="font-semibold text-lightNilla hover:text-black transition-all">
+                            Learn More
+                        </button>
+                    </div>
+
+                    <!-- Right Cards -->
+                    <div class="grid grid-cols-4 large:grid-cols-2 verySmall:grid-cols-1 gap-5 flex-1">
+
+                        <!-- Card 1 -->
+                        <div class="group bg-ultalightNilla rounded-xl p-3 hover:bg-lightNilla transition-all">
+                            <div class="overflow-hidden rounded-xl">
+                                <img src="assets/asset 51.webp" class="w-full group-hover:scale-110 transition-all"
+                                    alt="">
+                            </div>
+                            <p class="text-white font-bold text-center text-lg pt-4">Flat 14% Cashback <br>Code
+                                <br>WELCOMEFLIGHT
+                            </p>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="group bg-ultalightNilla rounded-xl p-3 hover:bg-lightNilla transition-all">
+                            <div class="overflow-hidden rounded-xl">
+                                <img src="assets/asset 52.webp" class="w-full group-hover:scale-110 transition-all"
+                                    alt="">
+                            </div>
+                            <p class="text-white font-bold text-center text-lg pt-4">100% Refund with <br>Cancellation
+                                Protect
+                            </p>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="group bg-ultalightNilla rounded-xl p-3 hover:bg-lightNilla transition-all">
+                            <div class="overflow-hidden rounded-xl">
+                                <img src="assets/asset 53.webp" class="w-full group-hover:scale-110 transition-all"
+                                    alt="">
+                            </div>
+                            <p class="text-white font-bold text-center text-lg pt-4">Flat 10% Cashback <br>Code HAPPYBUS
+                            </p>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="group bg-ultalightNilla rounded-xl p-3 hover:bg-lightNilla transition-all">
+                            <div class="overflow-hidden rounded-xl">
+                                <img src="assets/asset 54.webp" class="w-full group-hover:scale-110 transition-all"
+                                    alt="">
+                            </div>
+                            <p class="text-white font-bold text-center text-lg pt-4"> Sanitised Bus <br> TravelSafe+</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Footer Section -->
+        <footer class="w-full bg-bgColor flex justify-center px-4 py-16">
+            <div class="w-[90%] max-w-[1300px]">
+
+                <!-- Top -->
+                <div class="flex justify-between items-center large:flex-col large:gap-8 large:text-center">
+
+                    <!-- Left -->
+                    <div class="flex items-center gap-4 medium:flex-col">
+                        <p class="font-semibold text-xl medium:text-lg w-56 medium:w-full">
+                            Download Paytm App to Pay from anywhere
+                        </p>
+                        <div class="flex gap-3">
+                            <img src="assets/asset 57.svg" class="cursor-pointer" alt="">
+                            <img src="assets/asset 58.svg" class="cursor-pointer" alt="">
+                        </div>
+                    </div>
+
+                    <!-- Right -->
+                    <div class="flex gap-5">
+                        <img src="assets/asset 59.svg" class="cursor-pointer" alt="">
+                        <img src="assets/asset 60.svg" class="cursor-pointer" alt="">
+                        <img src="assets/asset 61.svg" class="cursor-pointer" alt="">
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="bg-line h-[1px] w-full my-10"></div>
+
+                <!-- Footer Links -->
+                <div class="flex flex-col gap-6">
+
+                    <!-- Investor Relations -->
+                    <details open class="group">
+                        <summary class="flex items-center gap-3 cursor-pointer font-bold text-fontColor">
+                            <img src="assets/asset 62.svg" class="group-open:rotate-45 transition-all" alt="">
+                            Investor Relations
+                        </summary>
+                        <div
+                            class="grid grid-cols-6 large:grid-cols-3 small:grid-cols-2 verySmall:grid-cols-1 gap-4 mt-6 pl-8">
+                            <p class="hover:text-black cursor-pointer">Home</p>
+                            <p class="hover:text-black cursor-pointer">Financials</p>
+                            <p class="hover:text-black cursor-pointer">Filings & Press Releases</p>
+                            <p class="hover:text-black cursor-pointer">News & Events</p>
+                            <p class="hover:text-black cursor-pointer">Corporate Governance</p>
+                            <p class="hover:text-black cursor-pointer">Resources</p>
+                        </div>
+                    </details>
+
+                    <!-- Remaining Sections -->
+                    <details>
+                        <summary class="font-bold cursor-pointer">
+                            More about Paytm
+                        </summary>
+                    </details>
+                    <details>
+                        <summary class="font-bold cursor-pointer">
+                            Company
+                        </summary>
+                    </details>
+                    <details>
+                        <summary class="font-bold cursor-pointer">
+                            Career
+                        </summary>
+                    </details>
+                    <details>
+                        <summary class="font-bold cursor-pointer">
+                            Recharge & Pay Bills
+                        </summary>
+                    </details>
+                    <details>
+                        <summary class="font-bold cursor-pointer">
+                            Pay Loan EMI, Insurance Premiums &
+                            Education Fee
+                        </summary>
+                    </details>
+                    <details>
+                        <summary class="font-bold cursor-pointer">
+                            Book Travel & Entertainment
+                        </summary>
+                    </details>
+                    <details>
+                        <summary class="font-bold cursor-pointer">
+                            Investments & Miscellaneous
+                        </summary>
+                    </details>
+                    <details>
+                        <summary class="font-bold cursor-pointer">
+                            Loans and Credit Cards
+                        </summary>
+                    </details>
+                    <details>
+                        <summary class="font-bold cursor-pointer">
+                            Financial Tools & Calculators
+                        </summary>
+                    </details>
+                </div>
+
+                <!-- Copyright -->
+                <div class="text-center mt-16 text-sm text-fontColor">Copyright © 2023 Paytm.All rights reserved.
+                </div>
+            </div>
+        </footer>
+
+
+        <!-- Bottom Color Strip -->
+        <div class="w-full">
+            <section class="w-full h-4 bg-nilla"></section>
+            <section class="w-full h-4 bg-darkNilla"></section>
+        </div>
+
+
+        <!--Download Bar -->
+        <div class="sticky bottom-0 z-30 w-full bg-[#E8F8FD] flex justify-center items-center py-3 px-4 shadow-lg">
+            <div class="w-[90%] max-w-[1300px] flex justify-between items-center relative medium:flex-col medium:gap-4">
+
+                <!-- Back To Top -->
+                <a href="#main" class="absolute right-0 -top-16 medium:-top-14 small:right-2">
+                    <img src="assets/asset 73.svg" alt="" class="w-12 medium:w-10 small:w-9">
+                </a>
+
+                <!-- Left -->
+                <div class="flex items-center gap-3 medium:flex-col medium:text-center">
+                    <img src="assets/asset 72.svg" alt="" class="w-11 small:w-9">
+                    <p class="font-bold text-fontColor text-sm small:text-xs">
+                        Download Paytm App to Pay from anywhere
+                    </p>
+                </div>
+
+                <!-- Button -->
+                <button
+                    class="bg-nilla text-white px-6 py-3 rounded-full font-semibold hover:bg-darkNilla transition-all small:px-4 small:py-2 small:text-sm">
+                    Download Now
+                </button>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
